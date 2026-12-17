@@ -1,0 +1,8 @@
+Synthetic HTTP fixtures and delayed first GMX 1h request, real browser timers.
+HeadlessChrome/153.0.8010.12
+layout [563, 589, 1280, '<details id="feedPanel" class="feed-panel" dir="rtl" open=""']
+['موقت · اتمام مهلت — GMX 1h: مهلت پاسخ منبع تمام شد (12 ثانیه) • ۱۴۰۵/۹/۲۶, ۲۱:۲۷:۳۹ تهران • تکرار ناموفق: 0 · تا مجاز شدن: 10 ثانیه', 'مهلت کندل نوبیتکس: 18 ثانیه · مکث افزوده پس از پاسخ: 1 ثانیه · زمان تهران', 'نوبیتکس\nاتمام مهلت · GMXUSDT:1h · 12001 ms · ۱۴۰۵/۹/۲۶, ۲۱:۲۷:۳۹\nوالکس\nپاسخ دریافت شد · GMXUSDT:1h · 82 ms · ۱۴۰۵/۹/۲۶, ۲۱:۲۷:۳۹\nاو\u200cام\u200cپی\u200cفینکس\nهنوز درخواستی ثبت نشده', 0]
+1280 PASS: timeout, adaptive deadline, successful automatic retry, alert cleared
+layout [332, 358, 390, '<details id="feedPanel" class="feed-panel" dir="rtl" open=""']
+['موقت · اتمام مهلت — GMX 1h: مهلت پاسخ منبع تمام شد (12 ثانیه) • ۱۴۰۵/۹/۲۶, ۲۱:۲۸:۰۷ تهران • تکرار ناموفق: 0 · تا مجاز شدن: 10 ثانیه', 'مهلت کندل نوبیتکس: 18 ثانیه · مکث افزوده پس از پاسخ: 1 ثانیه · زمان تهران', 'نوبیتکس\nاتمام مهلت · GMXUSDT:1h · 12004 ms · ۱۴۰۵/۹/۲۶, ۲۱:۲۸:۰۷\nوالکس\nپاسخ دریافت شد · GMXUSDT:1h · 13 ms · ۱۴۰۵/۹/۲۶, ۲۱:۲۸:۰۷\nاو\u200cام\u200cپی\u200cفینکس\nهنوز درخواستی ثبت نشده', 0]
+390 PASS: timeout, adaptive deadline, successful automatic retry, alert cleared

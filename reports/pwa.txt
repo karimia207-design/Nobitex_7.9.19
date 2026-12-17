@@ -1,0 +1,2 @@
+HeadlessChrome/153.0.8010.12 mobile
+Offline reload OK ['nobitex-v7919-shell-v1'] 12 shell assets, zero cached API responses. No uncaught exceptions.

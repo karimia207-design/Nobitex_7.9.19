@@ -1,0 +1,1 @@
+Local HTTP launcher: mocked upstream PASS. Candles/stats/auxiliary socket limits 31/10/6s, 429 preserved Retry-After=124 and fallback=60, timeout=504, unavailable=502, private path and unknown source rejected.
